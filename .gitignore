@@ -1,0 +1,4 @@
+__pycache__/
+highscore.json
+.DS_Store
+*.pyc
